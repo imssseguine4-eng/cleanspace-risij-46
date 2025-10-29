@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شاركنا قصتك | مدونة Risij.uk</title>
+    <meta name="description" content="نحن هنا لنستمع. سواء كان لديك سؤال، أو قصة توفير رائعة لمشاركتها، أو مجرد رغبة في إلقاء التحية، تواصل معنا. كل رسالة هي بداية محادثة جديدة.">
+    <meta name="keywords" content="اتصل بـ risij.uk, شارك قصة, تواصل معنا, خدمة العملاء">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container header-content">
+            <a href="index.html" class="site-title">Risij.uk Blog</a>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="offers.html">العروض</a></li>
+                    <li><a href="news.html">الأخبار</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="contact.html" class="active">اتصل بنا</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle" aria-label="Toggle menu">&#9776;</button>
+        </div>
+    </header>
+
+    <div class="container main-layout">
+        <main>
+            <section>
+                <h1>أخبرنا حكايتك</h1>
+                <p>كل قصة عظيمة تبدأ بمحادثة. نحن هنا لنستمع إلى قصصك، سواء كانت عن صفقة مذهلة وجدتها، أو سؤال لديك حول التوفير، أو فكرة لمقال تود أن تراه. مجتمعنا ينمو من خلال المشاركة، وصوتك يهمنا.</p>
+                <p>لا تتردد في التواصل معنا. كل رسالة تُقرأ بعناية، ونبذل قصارى جهدنا للرد على الجميع. دعنا نبدأ فصلاً جديدًا معًا.</p>
+            </section>
+            
+            <section class="contact-details">
+                <h2>طرق التواصل</h2>
+                <p><strong>البريد الإلكتروني:</strong> <a href="mailto:hello@risij.uk">hello@risij.uk</a> (هذه هي أفضل طريقة للوصول إلينا لجميع الاستفسارات).</p>
+                <p><strong>وسائل التواصل الاجتماعي:</strong> تابع قصصنا اليومية على منصاتنا الاجتماعية (ملاحظة: الروابط غير نشطة).</p>
+                
+                <!-- This is a non-functional form for display purposes only -->
+                <form action="#" method="post" class="contact-form">
+                    <h3>أو أرسل لنا رسالة مباشرة</h3>
+                    <div>
+                        <label for="name">الاسم:</label>
+                        <input type="text" id="name" name="name" required style="width: 100%; padding: 0.5rem; border: 1px solid var(--border-color); border-radius: 4px; font-family: var(--font-main);">
+                    </div>
+                    <div style="margin-top: 1rem;">
+                        <label for="email">البريد الإلكتروني:</label>
+                        <input type="email" id="email" name="email" required style="width: 100%; padding: 0.5rem; border: 1px solid var(--border-color); border-radius: 4px; font-family: var(--font-main);">
+                    </div>
+                    <div style="margin-top: 1rem;">
+                        <label for="message">رسالتك:</label>
+                        <textarea id="message" name="message" rows="6" required style="width: 100%; padding: 0.5rem; border: 1px solid var(--border-color); border-radius: 4px; font-family: var(--font-main);"></textarea>
+                    </div>
+                    <div style="margin-top: 1rem;">
+                        <button type="submit" style="padding: 0.75rem 1.5rem; background: var(--primary-color); color: white; border: none; border-radius: 4px; cursor: pointer; font-family: var(--font-main); font-weight: 700;">إرسال الحكاية</button>
+                    </div>
+                </form>
+
+            </section>
+        </main>
+
+        <aside class="sidebar">
+            <div class="widget">
+                <h3>أوقات العمل</h3>
+                <p>نحن فريق صغير ونقرأ رسائلنا من الاثنين إلى الجمعة، من 9 صباحًا حتى 5 مساءً. نعدك بالرد في أقرب وقت ممكن!</p>
+            </div>
+             <div class="widget">
+                <h3>اكتشف قصصًا جديدة</h3>
+                <p>بينما تنتظر ردنا، لماذا لا تستكشف بعضًا من أحدث حكايات التوفير لدينا؟ قم بزيارة <a href="https://risij.uk/">Risij.uk</a> للحصول على الإلهام.</p>
+            </div>
+        </aside>
+    </div>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <div class="footer-links">
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="offers.html">العروض</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                </ul>
+            </div>
+            <p>&copy; 2024 Risij.uk – كل الحقوق محفوظة</p>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelector('.menu-toggle').addEventListener('click', function() {
+            document.querySelector('.nav-menu').classList.toggle('active');
+        });
+    </script>
+</body>
+</html>
